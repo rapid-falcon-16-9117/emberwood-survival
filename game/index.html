@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Emberwood — A Survival Game</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #101623; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Emberwood: a survival game. Move with A and D, jump with W, swing your axe with mouse click or E to gather wood, stone and berries, eat berries with Q, craft a campfire with 1, a shelter with 2, a torch with 3, open the crafting panel with C. Survive three nights."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
